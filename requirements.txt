@@ -31,7 +31,7 @@ colorama==0.4.6
     #   tqdm
 constantly==23.10.4
     # via twisted
-cryptography==45.0.6
+cryptography==46.0.5
     # via
     #   pyopenssl
     #   scrapy
