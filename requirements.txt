@@ -128,7 +128,7 @@ lxml==6.0.0
     #   scrapy
 nltk==3.9.1
     # via daily-arxiv (pyproject.toml)
-orjson==3.11.1
+orjson==3.11.6
     # via langsmith
 packaging==25.0
     # via
