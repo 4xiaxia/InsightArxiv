@@ -174,7 +174,7 @@ pydantic-core==2.33.2
     # via pydantic
 pydispatcher==2.0.7
     # via scrapy
-pyopenssl==25.1.0
+pyopenssl==26.0.0
     # via scrapy
 python-dotenv==1.1.1
     # via
